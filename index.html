@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3 mois déjà ma Mira ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(-45deg, #ffccd5, #e0bbff, #ff9ec1, #ffb3d9);
+      background-size: 300% 300%;
+      animation: gradient 24s ease infinite;
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+    h1, h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 5.2rem;
+      margin: 20px 0;
+      color: #fff;
+      text-shadow: 0 4px 15px rgba(233,30,99,0.6);
+      line-height: 1;
+    }
+    p {
+      font-size: 1.5rem;
+      line-height: 1.75;
+      margin: 18px 0;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.35);
+    }
+    button {
+      padding: 14px 45px;
+      margin: 30px 12px 12px;
+      border: none;
+      background: rgba(255,255,255,0.9);
+      color: #d81b60;
+      font-size: 1.35rem;
+      font-weight: 600;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 8px 25px rgba(233,30,99,0.35);
+      transition: all 0.35s ease;
+    }
+    button:hover {
+      transform: translateY(-5px) scale(1.08);
+      background: #fff;
+      box-shadow: 0 12px 35px rgba(233,30,99,0.5);
+      color: #ad1457;
+    }
+    .hidden {
+      opacity: 0;
+      transform: scale(0.96);
+      transition: all 0.6s ease;
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+    }
+    .show {
+      opacity: 1;
+      transform: scale(1);
+      pointer-events: auto;
+    }
+    .heart-bg {
+      position: absolute;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      color: rgba(255,105,180,0.7);
+      pointer-events: none;
+      animation: float 12s infinite ease-in-out;
+    }
+    @keyframes float {
+      0%   { transform: translateY(110vh) translateX(-30vw) rotate(0deg); }
+      100% { transform: translateY(-30vh) translateX(40vw) rotate(360deg); }
+    }
+    .secret {
+      position: relative;
+      cursor: help;
+      border-bottom: 2px dashed #ff80ab;
+      transition: all 0.3s ease;
+    }
+    .secret:hover {
+      color: #ff4081;
+      transform: scale(1.05);
+      text-shadow: 0 0 8px rgba(255,64,129,0.6);
+    }
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+    .secret {
+      animation: gentlePulse 4s infinite ease-in-out;
+      animation-delay: 3s;
+    }
+    .secret span {
+      visibility: hidden;
+      width: max-content;
+      max-width: 280px;
+      background: rgba(255,245,247,0.95);
+      color: #c2185b;
+      text-align: center;
+      border-radius: 12px;
+      padding: 12px 18px;
+      position: absolute;
+      z-index: 20;
+      bottom: 140%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: all 0.4s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      font-size: 1.15rem;
+      font-style: italic;
+    }
+    .secret span::after {
+      content: "💕";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.4rem;
+    }
+    .secret:hover span {
+      visibility: visible;
+      opacity: 1;
+      bottom: 120%;
+    }
+    .fireworkHeart {
+      position: absolute;
+      font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+      color: #ff4081;
+      opacity: 0;
+      pointer-events: none;
+      animation: rise 1.8s forwards;
+    }
+    @keyframes rise {
+      0%   { transform: translateY(0) scale(0.4) rotate(0); opacity: 0.9; }
+      50%  { transform: translateY(-90px) scale(1.3) rotate(180deg); opacity: 1; }
+      100% { transform: translateY(-180px) scale(0.7) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cœurs flottants légers -->
+  <script>
+    const hearts = ["❤️","💗","💖","💕","💞","💓","💘","💝"];
+    for (let i = 0; i < 12; i++) {
+      const h = document.createElement("div");
+      h.className = "heart-bg";
+      h.innerHTML = hearts[Math.floor(Math.random()*hearts.length)];
+      h.style.left = Math.random() * 100 + "%";
+      h.style.animationDelay = Math.random() * -15 + "s";
+      h.style.animationDuration = (10 + Math.random() * 8) + "s";
+      document.body.appendChild(h);
+    }
+  </script>
+
+  <div class="container show" id="page1">
+    <h1>3 mois, ma Mira.</h1>
+    <p>Ça paraît court comme ça…<br>Mais avec toi Miracle, chaque jour est magique ❤️</p>
+
+    <!-- Incitation douce pour les secrets -->
+    <p style="font-size:1.35rem; margin:35px 0 45px; font-style:italic; opacity:0.9; color:#ffebee;">
+      (PS: touche ou survole les mots avec une petite ligne dessous,<br>j’ai glissé des petits mots qui vont, j'espère, te faire sourire 💕😘)
+    </p>
+
+    <button onclick="nextPage(1)">Continuer →</button>
+  </div>
+
+  <div class="container hidden" id="page2">
+    <h2>Quelques stats qui disent tout 🤣</h2>
+    <p>+90 jours de sourires rien qu'à nous deux</p>
+    <p><span class="secret">Des appels (ma partie préférée d'ailleurs 😂😂)<span>Tu l'auras deviné, j'aime trop entendre ta voix 🥰</span></span></p>
+    <p>C'est vrai, y'a la distance..</p>
+    <p>Mais je sens cette proximité entre nous.</p>
+    <button onclick="nextPage(2)">Suite →</button>
+  </div>
+
+  <div class="container hidden" id="page3">
+    <h2>Level 1 – Validé !</h2>
+    <p>Ces trois mois, c’était <span class="secret">découvrir<span>Tout était nouveau, magique, vraiment cool avec toi 😏</span></span>.<br><br>
+    Et maintenant, j’ai vraiment envie de <span class="secret">construire<span>Du solide, du vrai, du nous pour longtemps, ma Israella❤️</span></span>.</p>
+    <button onclick="finalMessage()">Débloquer Level 2 ❤️</button>
+  </div>
+
+  <div class="container hidden" id="page4">
+    <h2>Level 2 débloqué 💕</h2>
+    <p>Pas parce que c’est toujours rose.<br>Pas parce que tout est parfait.<br><br>
+    Mais parce que <strong>Toi + Moi</strong>, Miracle, ça vaut chaque seconde.<br><br>
+    <span class="secret">Merci pour ces 3 mois<span>Pour les rires, les confidences, les câlins, les baisers… et tout ce qui fait "nous" 😉</span></span><br><br>
+    Par la grâce de Dieu, le meilleur est encore devant nous…<br>et je suis tellement heureux que ce soit avec toi.</p>
+    <p style="font-size:2rem; margin-top:60px; font-weight:500;">Je t’aime fort, ma Mira ❤️</p>
+  </div>
+
+  <script>
+    function nextPage(page) {
+      const curr = document.getElementById("page" + page);
+      const nxt = document.getElementById("page" + (page + 1));
+      curr.classList.remove("show");
+      setTimeout(() => {
+        curr.classList.add("hidden");
+        nxt.classList.remove("hidden");
+        nxt.classList.add("show");
+      }, 400);
+    }
+
+    function finalMessage() {
+      const curr = document.getElementById("page3");
+      const fin = document.getElementById("page4");
+      curr.classList.remove("show");
+      setTimeout(() => {
+        curr.classList.add("hidden");
+        fin.classList.remove("hidden");
+        fin.classList.add("show");
+
+        for (let i = 0; i < 30; i++) {
+          const h = document.createElement("div");
+          h.className = "fireworkHeart";
+          h.innerHTML = ["❤️","💖","💗","💕"][Math.floor(Math.random()*4)];
+          h.style.left = Math.random() * 100 + "%";
+          h.style.top = Math.random() * 70 + 10 + "%";
+          h.style.animationDelay = Math.random() * 0.8 + "s";
+          fin.appendChild(h);
+          setTimeout(() => h.remove(), 3000);
+        }
+      }, 400);
+    }
+  </script>
+</body>
+</html>
